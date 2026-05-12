@@ -52,7 +52,7 @@ export default function Testimonials() {
               viewport={{ once: true }}
               transition={{ delay: index * 0.15, duration: 0.5 }}
               whileHover={{ y: -6, boxShadow: '0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04)' }}
-              className="bg-white rounded-2xl relative overflow-hidden flex flex-col transition-all duration-300 shadow-sm border border-gray-100"
+              className="bg-white rounded-2xl relative overflow-hidden flex flex-col transition-all duration-300 shadow-sm border border-gray-100 cursor-pointer"
             >
               {/* Top Accent Line */}
               <div className="absolute top-0 left-0 w-full h-[3px] bg-[var(--color-brand-green)] z-10"></div>

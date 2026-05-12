@@ -62,7 +62,7 @@ export default function EmployeeJourney() {
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.15, duration: 0.5 }}
                 whileHover={{ scale: 1.05, y: -5 }}
-                className="group flex flex-col items-center text-center cursor-default bg-white p-4 rounded-xl shadow-sm border border-gray-100 hover:shadow-md hover:border-[var(--color-brand-green)]/30 transition-all"
+                className="group flex flex-col items-center text-center cursor-pointer bg-white p-4 rounded-xl shadow-sm border border-gray-100 hover:shadow-md hover:border-[var(--color-brand-green)]/30 transition-all"
               >
                 <div className="w-12 h-12 rounded-full bg-[var(--color-brand-light-tint)] text-[var(--color-brand-navy)] flex items-center justify-center font-bold text-lg mb-4 group-hover:bg-[var(--color-brand-green)] group-hover:text-white transition-colors">
                   {stage.id}

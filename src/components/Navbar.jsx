@@ -36,7 +36,7 @@ export default function Navbar() {
             <a
               key={item}
               href={`#${item.toLowerCase()}`}
-              className="relative text-[var(--color-brand-navy)] hover:text-[var(--color-brand-green)] transition-colors group"
+              className="relative text-[var(--color-brand-navy)] hover:text-[var(--color-brand-green)] transition-colors group cursor-pointer"
             >
               {item}
               <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-[var(--color-brand-green)] transition-all group-hover:w-full"></span>
@@ -48,7 +48,7 @@ export default function Navbar() {
         <motion.button
           whileHover={{ scale: 1.05 }}
           whileTap={{ scale: 0.97 }}
-          className="bg-[var(--color-brand-green)] text-white px-6 py-2.5 rounded-lg font-medium shadow-[0_4px_14px_0_rgba(34,197,94,0.39)] hover:shadow-[0_6px_20px_rgba(34,197,94,0.23)] transition-shadow"
+          className="bg-[var(--color-brand-green)] text-white px-6 py-2.5 rounded-lg font-medium shadow-[0_4px_14px_0_rgba(34,197,94,0.39)] hover:shadow-[0_6px_20px_rgba(34,197,94,0.23)] transition-shadow cursor-pointer"
         >
           Get a Demo
         </motion.button>

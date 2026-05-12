@@ -20,11 +20,11 @@ export default function Footer() {
           <div>
             <h4 className="font-bold text-[var(--color-brand-navy)] font-heading mb-6">Quick Links</h4>
             <ul className="space-y-4 text-gray-500">
-              <li><a href="#features" className="hover:text-[var(--color-brand-green)] transition-colors">Features</a></li>
-              <li><a href="#modules" className="hover:text-[var(--color-brand-green)] transition-colors">Modules</a></li>
-              <li><a href="#benefits" className="hover:text-[var(--color-brand-green)] transition-colors">Benefits</a></li>
-              <li><a href="#contact" className="hover:text-[var(--color-brand-green)] transition-colors">Contact</a></li>
-              <li><a href="#" className="hover:text-[var(--color-brand-green)] transition-colors">Privacy Policy</a></li>
+              <li><a href="#features" className="hover:text-[var(--color-brand-green)] transition-colors cursor-pointer">Features</a></li>
+              <li><a href="#modules" className="hover:text-[var(--color-brand-green)] transition-colors cursor-pointer">Modules</a></li>
+              <li><a href="#benefits" className="hover:text-[var(--color-brand-green)] transition-colors cursor-pointer">Benefits</a></li>
+              <li><a href="#contact" className="hover:text-[var(--color-brand-green)] transition-colors cursor-pointer">Contact</a></li>
+              <li><a href="#" className="hover:text-[var(--color-brand-green)] transition-colors cursor-pointer">Privacy Policy</a></li>
             </ul>
           </div>
 
@@ -56,7 +56,7 @@ export default function Footer() {
             © 2025 SanPurnam Infotech Pvt. Ltd. All rights reserved.
           </p>
           <div className="text-sm text-gray-500">
-            <a href="https://www.yourhrms.com" target="_blank" rel="noopener noreferrer" className="hover:text-[var(--color-brand-green)] transition-colors">
+            <a href="https://www.yourhrms.com" target="_blank" rel="noopener noreferrer" className="hover:text-[var(--color-brand-green)] transition-colors cursor-pointer">
               www.yourhrms.com
             </a>
           </div>

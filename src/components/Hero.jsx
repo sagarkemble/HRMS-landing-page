@@ -110,14 +110,14 @@ export default function Hero() {
             <motion.button
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.97 }}
-              className="bg-[var(--color-brand-green)] text-white px-8 py-3.5 rounded-lg font-medium shadow-lg hover:shadow-xl transition-all"
+              className="bg-[var(--color-brand-green)] text-white px-8 py-3.5 rounded-lg font-medium shadow-lg hover:shadow-xl transition-all cursor-pointer"
             >
               Start Free Trial
             </motion.button>
             <motion.button
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.97 }}
-              className="bg-transparent border-2 border-[var(--color-brand-navy)] text-[var(--color-brand-navy)] px-8 py-3.5 rounded-lg font-medium hover:bg-[var(--color-brand-navy)] hover:text-white transition-all"
+              className="bg-transparent border-2 border-[var(--color-brand-navy)] text-[var(--color-brand-navy)] px-8 py-3.5 rounded-lg font-medium hover:bg-[var(--color-brand-navy)] hover:text-white transition-all cursor-pointer"
             >
               Watch Demo
             </motion.button>
@@ -165,7 +165,7 @@ export default function Hero() {
                 {/* Row 1: Stat Cards */}
                 <div className="grid grid-cols-3 gap-3">
                   {/* Card 1: Attendance */}
-                  <div className="bg-white p-3 rounded-xl shadow-sm border border-gray-100">
+                  <div className="bg-white p-3 rounded-xl shadow-sm border border-gray-100 cursor-pointer hover:border-gray-200 transition-colors">
                     <div className="flex items-center gap-1.5 mb-1.5">
                       <CheckCircle2 className="w-3.5 h-3.5 text-[var(--color-brand-green)]" />
                       <span className="text-[10px] text-gray-500 font-medium">Attendance Today</span>
@@ -180,7 +180,7 @@ export default function Hero() {
                   </div>
 
                   {/* Card 2: Payroll */}
-                  <div className="bg-white p-3 rounded-xl shadow-sm border border-gray-100">
+                  <div className="bg-white p-3 rounded-xl shadow-sm border border-gray-100 cursor-pointer hover:border-gray-200 transition-colors">
                     <div className="flex items-center gap-1.5 mb-1.5">
                       <IndianRupee className="w-3.5 h-3.5 text-[var(--color-brand-navy)]" />
                       <span className="text-[10px] text-gray-500 font-medium">Processed This Month</span>
@@ -194,7 +194,7 @@ export default function Hero() {
                   </div>
 
                   {/* Card 3: Open Positions */}
-                  <div className="bg-white p-3 rounded-xl shadow-sm border border-gray-100">
+                  <div className="bg-white p-3 rounded-xl shadow-sm border border-gray-100 cursor-pointer hover:border-gray-200 transition-colors">
                     <div className="flex items-center gap-1.5 mb-1.5">
                       <Briefcase className="w-3.5 h-3.5 text-[var(--color-brand-navy)]" />
                       <span className="text-[10px] text-gray-500 font-medium">Active Job Openings</span>
@@ -211,7 +211,7 @@ export default function Hero() {
                 {/* Row 2: Charts and Activity */}
                 <div className="grid grid-cols-2 gap-3 flex-1">
                   {/* Mini Bar Chart */}
-                  <div className="bg-white p-4 rounded-xl shadow-sm border border-gray-100 flex flex-col">
+                  <div className="bg-white p-4 rounded-xl shadow-sm border border-gray-100 flex flex-col cursor-pointer hover:border-gray-200 transition-colors">
                     <div className="text-[10px] font-bold text-[var(--color-brand-navy)] mb-3">Attendance This Week</div>
                     <div className="flex-1 flex items-end justify-between gap-2">
                       {[240, 255, 247, 260, 210].map((val, i) => (
@@ -233,7 +233,7 @@ export default function Hero() {
                   </div>
 
                   {/* Activity Feed */}
-                  <div className="bg-white p-4 rounded-xl shadow-sm border border-gray-100 flex flex-col">
+                  <div className="bg-white p-4 rounded-xl shadow-sm border border-gray-100 flex flex-col cursor-pointer hover:border-gray-200 transition-colors">
                     <div className="text-[10px] font-bold text-[var(--color-brand-navy)] mb-3">Recent Activity</div>
                     <div className="flex-1 flex flex-col justify-between">
                       <div className="flex items-center justify-between text-[10px]">

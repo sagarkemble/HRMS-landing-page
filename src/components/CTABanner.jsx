@@ -41,7 +41,7 @@ export default function CTABanner() {
           <motion.button
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.97 }}
-            className="relative z-10 bg-[var(--color-brand-green)] text-white px-10 py-4 rounded-xl font-semibold text-base shadow-[0_10px_30px_rgba(34,197,94,0.3)] hover:shadow-[0_15px_40px_rgba(34,197,94,0.4)] transition-all"
+            className="relative z-10 bg-[var(--color-brand-green)] text-white px-10 py-4 rounded-xl font-semibold text-base shadow-[0_10px_30px_rgba(34,197,94,0.3)] hover:shadow-[0_15px_40px_rgba(34,197,94,0.4)] transition-all cursor-pointer"
           >
             Book a Free Demo
           </motion.button>

@@ -40,7 +40,7 @@ export default function ModulesMarquee() {
               <motion.div
                 key={i}
                 whileHover={{ scale: 1.05 }}
-                className="flex items-center gap-2 px-5 py-2 rounded-full bg-white/5 border border-white/10 text-white font-medium text-sm shadow-sm hover:bg-white/15 transition-colors cursor-default"
+                className="flex items-center gap-2 px-5 py-2 rounded-full bg-white/5 border border-white/10 text-white font-medium text-sm shadow-sm hover:bg-white/15 transition-colors cursor-pointer"
               >
                 <Icon className="w-4 h-4 text-[var(--color-brand-green)]" />
                 {mod.label}

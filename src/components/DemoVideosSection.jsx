@@ -75,7 +75,7 @@ export default function DemoVideosSection() {
               viewport={{ once: true }}
               transition={{ delay: index * 0.1, duration: 0.5 }}
               whileHover={{ y: -6, boxShadow: '0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04)' }}
-              className="bg-white rounded-2xl overflow-hidden border border-[#E2E8F0] flex flex-col transition-all duration-300"
+              className="bg-white rounded-2xl overflow-hidden border border-[#E2E8F0] flex flex-col transition-all duration-300 cursor-pointer"
             >
               {/* Thumbnail / Video Area */}
               <div className="relative w-full pt-[56.25%]">
@@ -123,7 +123,7 @@ export default function DemoVideosSection() {
           <motion.button
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.97 }}
-            className="bg-[var(--color-brand-green)] text-[var(--color-brand-navy)] px-8 py-4 rounded-lg font-bold text-base shadow-lg hover:shadow-xl transition-all"
+            className="bg-[var(--color-brand-green)] text-[var(--color-brand-navy)] px-8 py-4 rounded-lg font-bold text-base shadow-lg hover:shadow-xl transition-all cursor-pointer"
           >
             Book a Personalized Demo
           </motion.button>

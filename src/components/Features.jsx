@@ -69,7 +69,7 @@ export default function Features() {
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.1, duration: 0.5 }}
                 whileHover={{ y: -8, boxShadow: '0 20px 40px rgba(0,0,0,0.1)' }}
-                className="group bg-white rounded-2xl p-8 border border-gray-100 relative overflow-hidden transition-all duration-300"
+                className="group bg-white rounded-2xl p-8 border border-gray-100 relative overflow-hidden transition-all duration-300 cursor-pointer"
               >
                 {/* Hover green border accent */}
                 <div className="absolute left-0 top-0 bottom-0 w-1 bg-[var(--color-brand-green)] transform -translate-x-full group-hover:translate-x-0 transition-transform duration-300"></div>
